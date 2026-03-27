@@ -1,0 +1,13 @@
+C:\Users\sinbc\source\repos\KPASSET\KPASSET\obj\Debug\KPASSET.FrmLogin.resources
+C:\Users\sinbc\source\repos\KPASSET\KPASSET\obj\Debug\KPASSET.Properties.Resources.resources
+C:\Users\sinbc\source\repos\KPASSET\KPASSET\obj\Debug\KPASSET.csproj.GenerateResource.cache
+C:\Users\sinbc\source\repos\KPASSET\KPASSET\obj\Debug\KPASSET.csproj.CoreCompileInputs.cache
+C:\Users\sinbc\source\repos\KPASSET\KPASSET\bin\Debug\KPASSET.exe.config
+C:\Users\sinbc\source\repos\KPASSET\KPASSET\bin\Debug\KPASSET.exe
+C:\Users\sinbc\source\repos\KPASSET\KPASSET\bin\Debug\KPASSET.pdb
+C:\Users\sinbc\source\repos\KPASSET\KPASSET\bin\Debug\Newtonsoft.Json.dll
+C:\Users\sinbc\source\repos\KPASSET\KPASSET\bin\Debug\Newtonsoft.Json.xml
+C:\Users\sinbc\source\repos\KPASSET\KPASSET\obj\Debug\KPASSET.csproj.CopyComplete
+C:\Users\sinbc\source\repos\KPASSET\KPASSET\obj\Debug\KPASSET.exe
+C:\Users\sinbc\source\repos\KPASSET\KPASSET\obj\Debug\KPASSET.pdb
+C:\Users\sinbc\source\repos\KPASSET\KPASSET\obj\Debug\KPASSET.FrmMain.resources
